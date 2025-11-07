@@ -1,0 +1,1 @@
+[AdhvikIndoorGolf React component from your mockup here]
